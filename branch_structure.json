@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "main",
+    "origin",
+    "security/remove-polinrider-malware"
+  ],
+  "parent": {
+    "main": null,
+    "origin": "main",
+    "security/remove-polinrider-malware": "main"
+  },
+  "order": [
+    "main",
+    "origin",
+    "security/remove-polinrider-malware"
+  ]
+}
